@@ -1,0 +1,16 @@
+{
+  "template": {
+    "enabled": true,
+    "filePath": "./templates/multi-row-template.xlsx",
+    "sheetName": "Sheet1",
+    "multiRowMode": true,
+    "multiRowConfig": {
+      "enabled": true,
+      "headerRowNumber": 1,
+      "testNumberRowNumber": 2,
+      "codeLineStartRow": 3,
+      "codeLineEndRow": 3,
+      "spacingRows": 1
+    }
+  }
+}
